@@ -3,6 +3,8 @@ public class HelloController{
 
 @GetMapping("/hello")
 public void hello(){
+sout
+system.out.println("userLogin");
 
 system.out.println("userDelete");
 }
