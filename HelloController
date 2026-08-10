@@ -5,6 +5,8 @@ public class HelloController{
 public void hello(){
 sout
 system.out.println("userLogin");
+
+system.out.println("userDelete");
 }
 
 
