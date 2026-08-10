@@ -1,0 +1,10 @@
+@RET
+public class HelloController{
+
+@GetMapping("/hello")
+public void hello(){
+system.out.println("userLogin");
+}
+
+
+}
