@@ -1,5 +1,5 @@
 public class Hello{
 public static void main(args){
-system.out.println("hello git")
+system.out.println("hello git");
 }
 }
